@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.ali.pdfpen'
+    compileSdk 33
+    defaultConfig {
+        applicationId 'com.ali.pdfpen'
+        minSdk 19
+        targetSdk 28
+        versionCode 1
+        versionName '1.0'
+        ndk { abiFilters 'armeabi-v7a' }
+    }
+}
+dependencies { implementation 'com.github.mhiew:pdfium-android:1.9.2' }
